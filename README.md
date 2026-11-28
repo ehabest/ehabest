@@ -248,7 +248,7 @@ I build and improve web experiences where **engineering, performance, and visual
     </td>
   </tr>
   <tr>
-    <td> 
+   <td align="center" width="16%">
    <img src="https://l.habyby.net/logo?name=adobe-acrobat&format=svg" width="64" height="64" alt="Social Media Sharing" />
       <br /><b>Adobe Acrobat</b>
     </td>
