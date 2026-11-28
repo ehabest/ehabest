@@ -249,7 +249,7 @@ I build and improve web experiences where **engineering, performance, and visual
   </tr>
   <tr>
     <td> 
-   <img src="https://l.habyby.net/logo?name=adobe-acrobat&format=url" width="64" height="64" alt="Social Media Sharing" />
+   <img src="https://l.habyby.net/logo?name=adobe-acrobat&format=svg" width="64" height="64" alt="Social Media Sharing" />
       <br /><b>Adobe Acrobat</b>
     </td>
   </tr>
