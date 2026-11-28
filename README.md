@@ -321,6 +321,10 @@ I build and improve web experiences where **engineering, performance, and visual
        <img src="https://l.habyby.net/images/social/svg/aws-logo-transparent.svg" alt="Aws" loading="lazy" width="64" height="64" />
        <br /><b>AWS</b>
     </td>
+     <td align="center" width="16%">
+         <img src="https://l.habyby.net/images/social/svg/ios-logo-transparent.svg" alt="macOS" loading="lazy" width="64" height="64" />
+       <br /><b>macOS</b>
+    </td>
       <td align="center" width="16%">
          <img src="https://l.habyby.net/images/social/svg/illustrator-logo-transparent.svg" alt="Illustrator" loading="lazy" width="64" height="64" />
        <br /><b>Illustrator</b>
@@ -328,7 +332,7 @@ I build and improve web experiences where **engineering, performance, and visual
     <td></td>
     <td></td>
     <td></td>
-    <td></td>
+   
    
     
     
