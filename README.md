@@ -278,9 +278,9 @@ I build and improve web experiences where **engineering, performance, and visual
         <img src="https://l.habyby.net/images/social/svg/api-logo-transparent.svg" alt="API" loading="lazy" width="64" height="64"/>
        <br /><b>API</b>
     </td>
-     <td align="center" width="16%">
-        <img src="https://l.habyby.net/images/social/svg/cross-browser-testing-logo-transparent.svg" alt="Cross-browser-testing" loading="lazy" width="64" height="64" />
-       <br /><b>Cross browser testing</b>
+   <td align="center" width="16%">
+         <img src="https://l.habyby.net/images/social/svg/ios-logo-transparent.svg" alt="macOS" loading="lazy" width="64" height="64" />
+       <br /><b>macOS</b>
     </td>
     <td align="center" width="16%">
         <img src="https://l.habyby.net/images/social/svg/databases-hosting-logo-transparent.svg" alt="Databases-hosting" loading="lazy" width="64" height="64" />
@@ -321,24 +321,7 @@ I build and improve web experiences where **engineering, performance, and visual
    
     
   </tr>
-  <tr>
-      <td align="center" width="16%">
-       <img src="https://l.habyby.net/images/social/svg/aws-logo-transparent.svg" alt="Aws" loading="lazy" width="64" height="64" />
-       <br /><b>AWS</b>
-    </td>
-     <td align="center" width="16%">
-         <img src="https://l.habyby.net/images/social/svg/ios-logo-transparent.svg" alt="macOS" loading="lazy" width="64" height="64" />
-       <br /><b>macOS</b>
-    </td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-   
-   
-    
-    
-  </tr>
+
 
   
 </table>
