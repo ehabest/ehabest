@@ -176,10 +176,11 @@ I build and improve web experiences where **engineering, performance, and visual
       <img src="https://l.habyby.net/images/social/color-transparent/cloudflare-logo-transparent.png" width="64" height="64" alt="Cloudflare" />
       <br /><b>Cloudflare</b>
     </td>
-     <td align="center" width="16%">
-        <img src="https://l.habyby.net/images/social/svg/ai-logo-transparent.svg" alt="Ai" loading="lazy" width="64" height="64" />
-       <br /><b>Ai</b>
+    <td align="center" width="16%">
+      <img src="https://l.habyby.net/images/social/color-transparent/aspnet-logo-transparent.png" width="64" height="64" alt="ASP.NET" />
+      <br /><b>ASP.NET</b>
     </td>
+     
    
     
    
@@ -214,10 +215,7 @@ I build and improve web experiences where **engineering, performance, and visual
       <img src="https://l.habyby.net/images/social/color-transparent/user-acceptance-testing-logo-transparent.png" width="64" height="64" alt="UAT" />
       <br /><b>UAT</b>
     </td>
-    <td align="center" width="16%">
-      <img src="https://l.habyby.net/images/social/color-transparent/functional-testing-logo-transparent.png" width="64" height="64" alt="Functional Testing" />
-      <br /><b>Functional</b>
-    </td>
+   
  
    
      
@@ -225,6 +223,10 @@ I build and improve web experiences where **engineering, performance, and visual
    
   </tr>
   <tr>
+     <td align="center" width="16%">
+      <img src="https://l.habyby.net/images/social/color-transparent/functional-testing-logo-transparent.png" width="64" height="64" alt="Functional Testing" />
+      <br /><b>Functional</b>
+    </td>
        <td align="center" width="16%">
       <img src="https://l.habyby.net/images/social/color-transparent/databases-hosting-logo-transparent.png" width="64" height="64" alt="Databases" />
       <br /><b>Databases</b>
@@ -242,15 +244,16 @@ I build and improve web experiences where **engineering, performance, and visual
       <br /><b>Azure</b>
     </td>
      <td align="center" width="16%">
-      <img src="https://l.habyby.net/images/social/color-transparent/aspnet-logo-transparent.png" width="64" height="64" alt="ASP.NET" />
-      <br /><b>ASP.NET</b>
+        <img src="https://l.habyby.net/images/social/svg/ai-logo-transparent.svg" alt="Ai" loading="lazy" width="64" height="64" />
+       <br /><b>Ai</b>
     </td>
-    <td align="center" width="16%">
+  
+  </tr>
+  <tr>
+      <td align="center" width="16%">
        <img src="https://l.habyby.net/images/social/svg/email-logo-transparent.svg" alt="Bulk email" loading="lazy" width="64" height="64" />
        <br /><b>Bulk email</b>
     </td>
-  </tr>
-  <tr>
      <td align="center" width="16%">
          <img src="https://l.habyby.net/images/social/svg/ocr-logo-transparent.svg" alt="Ocr" loading="lazy" width="64" height="64" />
        <br /><b>OCR</b>
