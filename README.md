@@ -250,9 +250,25 @@ I build and improve web experiences where **engineering, performance, and visual
   <img src="https://l.habyby.net/images/social/svg/ai-logo-transparent.svg" alt="Ai" loading="lazy" width="48" height="48">
   
   <tr>
+     <td align="center" width="16%">
+        <img src="https://l.habyby.net/images/social/svg/api-logo-transparent.svg" alt="API" loading="lazy" width="64" height="64"/>
+       <br /><b>API</b>
+    </td>
+     <td align="center" width="16%">
+        <img src="https://l.habyby.net/images/social/svg/cross-browser-testing-logo-transparent.svg" alt="Cross-browser-testing" loading="lazy" width="64" height="64">
+       <br /><b>Cross browser testing</b>
+    </td>
+    <td align="center" width="16%">
+       <img src="https://l.habyby.net/images/social/svg/aws-logo-transparent.svg" alt="Aws" loading="lazy" width="64" height="64">
+       <br /><b>AWS</b>
+    </td>
     <td align="center" width="16%">
         <img src="https://l.habyby.net/images/social/svg/ai-logo-transparent.svg" alt="Ai" loading="lazy" width="64" height="64" />
        <br /><b>Ai</b>
+    </td>
+     <td align="center" width="16%">
+        <img src="https://l.habyby.net/images/social/svg/azure-logo-transparent.svg" alt="Azure" loading="lazy" width="64" height="64">
+       <br /><b>Azure</b>
     </td>
      <td align="center" width="16%">
        <img src="https://l.habyby.net/logo?name=adobe-acrobat&format=svg" width="64" height="64" alt="Adobe Acrobat" />
