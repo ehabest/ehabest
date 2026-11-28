@@ -156,6 +156,10 @@ I build and improve web experiences where **engineering, performance, and visual
    
   </tr>
   <tr>
+      <td align="center" width="16%">
+      <img src="https://l.habyby.net/images/social/color-transparent/microsoft-office-logo-transparent.png" width="64" height="64" alt="Microsoft Office" />
+      <br /><b>MS Office</b>
+    </td>
     <td align="center" width="16%">
       <img src="https://l.habyby.net/images/social/color-transparent/cross-browser-testing-logo-transparent.png" width="64" height="64" alt="Cross-Browser Testing" />
       <br /><b>Cross-Browser</b>
@@ -168,18 +172,16 @@ I build and improve web experiences where **engineering, performance, and visual
         <img src="https://l.habyby.net/images/social/svg/databases-hosting-logo-transparent.svg" alt="Databases-hosting" loading="lazy" width="64" height="64" />
        <br /><b>Databases hosting</b>
     </td>
-    <td align="center" width="16%">
-      <img src="https://l.habyby.net/images/social/color-transparent/xcode-logo-transparent.png" width="64" height="64" alt="Xcode" />
-      <br /><b>Xcode</b>
-    </td>
-    <td align="center" width="16%">
-      <img src="https://l.habyby.net/images/social/color-transparent/android-studio-logo-transparent.png" width="64" height="64" alt="Android Studio" />
-      <br /><b>Android Studio</b>
-    </td>
       <td align="center" width="16%">
-      <img src="https://l.habyby.net/images/social/color-transparent/google-analytics-logo-transparent.png" width="64" height="64" alt="Google Analytics" />
-      <br /><b>Google Analytics</b>
+      <img src="https://l.habyby.net/images/social/color-transparent/cloudflare-logo-transparent.png" width="64" height="64" alt="Cloudflare" />
+      <br /><b>Cloudflare</b>
     </td>
+     <td align="center" width="16%">
+        <img src="https://l.habyby.net/images/social/svg/ai-logo-transparent.svg" alt="Ai" loading="lazy" width="64" height="64" />
+       <br /><b>Ai</b>
+    </td>
+   
+    
    
    
      
@@ -188,6 +190,18 @@ I build and improve web experiences where **engineering, performance, and visual
   
   </tr>
   <tr>
+<td align="center" width="16%">
+      <img src="https://l.habyby.net/images/social/color-transparent/xcode-logo-transparent.png" width="64" height="64" alt="Xcode" />
+      <br /><b>Xcode</b>
+    </td>
+     <td align="center" width="16%">
+      <img src="https://l.habyby.net/images/social/color-transparent/android-studio-logo-transparent.png" width="64" height="64" alt="Android Studio" />
+      <br /><b>Android Studio</b>
+    </td>
+      <td align="center" width="16%">
+      <img src="https://l.habyby.net/images/social/color-transparent/google-analytics-logo-transparent.png" width="64" height="64" alt="Google Analytics" />
+      <br /><b>Google Analytics</b>
+    </td>
      <td align="center" width="16%">
       <img src="https://l.habyby.net/images/social/color-transparent/testing-logo-transparent.png" width="64" height="64" alt="Testing" />
       <br /><b>Testing</b>
@@ -195,14 +209,6 @@ I build and improve web experiences where **engineering, performance, and visual
      <td align="center" width="16%">
       <img src="https://l.habyby.net/images/social/color-transparent/performance-testing-logo-transparent.png" width="64" height="64" alt="Performance Testing" />
       <br /><b>Performance</b>
-    </td>
-    <td align="center" width="16%">
-      <img src="https://l.habyby.net/images/social/color-transparent/microsoft-office-logo-transparent.png" width="64" height="64" alt="Microsoft Office" />
-      <br /><b>MS Office</b>
-    </td>
-     <td align="center" width="16%">
-      <img src="https://l.habyby.net/images/social/color-transparent/cloudflare-logo-transparent.png" width="64" height="64" alt="Cloudflare" />
-      <br /><b>Cloudflare</b>
     </td>
      <td align="center" width="16%">
       <img src="https://l.habyby.net/images/social/color-transparent/user-acceptance-testing-logo-transparent.png" width="64" height="64" alt="UAT" />
@@ -252,10 +258,6 @@ I build and improve web experiences where **engineering, performance, and visual
      <td align="center" width="16%">
          <img src="https://l.habyby.net/images/social/svg/qrcode-logo-transparent.svg" alt="Qrcode" loading="lazy" width="64" height="64" />
        <br /><b>QR Code</b>
-    </td>
-     <td align="center" width="16%">
-        <img src="https://l.habyby.net/images/social/svg/ai-logo-transparent.svg" alt="Ai" loading="lazy" width="64" height="64" />
-       <br /><b>Ai</b>
     </td>
       <td align="center" width="16%">
          <img src="https://l.habyby.net/images/social/svg/ios-logo-transparent.svg" alt="macOS" loading="lazy" width="64" height="64" />
