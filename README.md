@@ -255,7 +255,9 @@ I build and improve web experiences where **engineering, performance, and visual
     </td>
    
   </tr>
-   <td align="center" width="16%">
+  
+  <tr>
+     <td align="center" width="16%">
       <img src="https://l.habyby.net/images/social/color-transparent/cloudflare-logo-transparent.png" width="64" height="64" alt="Cloudflare" />
       <br /><b>Cloudflare</b>
     </td>
@@ -263,7 +265,6 @@ I build and improve web experiences where **engineering, performance, and visual
       <img src="https://l.habyby.net/images/social/color-transparent/social-media-sharing-logo-transparent.png" width="64" height="64" alt="Social Media Sharing" />
       <br /><b>Social Sharing</b>
     </td>
-  <tr>
      <td align="center" width="16%">
         <img src="https://l.habyby.net/images/social/svg/frontend-logo-transparent.svg" alt="Frontend" loading="lazy" width="64" height="64">
        <br /><b>Frontend</b>
