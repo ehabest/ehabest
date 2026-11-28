@@ -92,15 +92,7 @@ I build and improve web experiences where **engineering, performance, and visual
     </td>
   </tr>
   <tr>
-    <td align="center" width="16%">
-      <img src="https://l.habyby.net/images/social/color-transparent/web-hosting-logo-transparent.png" width="64" height="64" alt="Web Hosting" />
-      <br /><b>Web Hosting</b>
-    </td>
-    <td align="center" width="16%">
-      <img src="https://l.habyby.net/images/social/color-transparent/cms-logo-transparent.png" width="64" height="64" alt="CMS" />
-      <br /><b>CMS</b>
-    </td>
-    <td align="center" width="16%">
+     <td align="center" width="16%">
       <img src="https://l.habyby.net/images/social/color-transparent/responsive-design-logo-transparent.png" width="64" height="64" alt="Responsive" />
       <br /><b>Responsive</b>
     </td>
@@ -109,8 +101,28 @@ I build and improve web experiences where **engineering, performance, and visual
       <br /><b>UI/UX</b>
     </td>
      <td align="center" width="16%">
+      <img src="https://l.habyby.net/images/social/color-transparent/social-media-seo-logo-transparent.png" width="64" height="64" alt="SEO" />
+      <br /><b>SEO</b>
+    </td>
+     <td align="center" width="16%">
+      <img src="https://l.habyby.net/images/social/color-transparent/cms-logo-transparent.png" width="64" height="64" alt="CMS" />
+      <br /><b>CMS</b>
+    </td>
+     <td align="center" width="16%">
+      <img src="https://l.habyby.net/images/social/color-transparent/bootstrap-logo-transparent.png" width="64" height="64" alt="Bootstrap" />
+      <br /><b>Bootstrap</b>
+    </td>
+     <td align="center" width="16%">
+      <img src="https://l.habyby.net/images/social/color-transparent/adminltr-logo-transparent.png" width="64" height="64" alt="adminLTR" />
+      <br /><b>adminLTR</b>
+    </td>
+     <td align="center" width="16%">
       <img src="https://l.habyby.net/images/social/color-transparent/photoshop-logo-transparent.png" width="64" height="64" alt="Photoshop" />
       <br /><b>Photoshop</b>
+    </td>
+      <td align="center" width="16%">
+      <img src="https://l.habyby.net/images/social/color-transparent/logo-design-logo-transparent.png" width="64" height="64" alt="Logo Design" />
+      <br /><b>Logo Design</b>
     </td>
     <td align="center" width="16%">
       <img src="https://l.habyby.net/images/social/color-transparent/filmora-logo-transparent.png" width="64" height="64" alt="Filmora" />
@@ -118,6 +130,22 @@ I build and improve web experiences where **engineering, performance, and visual
     </td>
   </tr>
   <tr>
+     <td align="center" width="16%">
+      <img src="https://l.habyby.net/images/social/color-transparent/google-analytics-logo-transparent.png" width="64" height="64" alt="Google Analytics" />
+      <br /><b>Google Analytics</b>
+    </td>
+    <td align="center" width="16%">
+       <img src="https://l.habyby.net/images/social/svg/google-ads-logo-transparent.svg" alt="Google-ads" loading="lazy" width="64" height="64">
+       <br /><b>Google Ads</b>
+    </td>
+    <td align="center" width="16%">
+      <img src="https://l.habyby.net/images/social/color-transparent/cross-browser-testing-logo-transparent.png" width="64" height="64" alt="Cross-Browser Testing" />
+      <br /><b>Cross-Browser</b>
+    </td>
+      <td align="center" width="16%">
+      <img src="https://l.habyby.net/images/social/color-transparent/web-hosting-logo-transparent.png" width="64" height="64" alt="Web Hosting" />
+      <br /><b>Web Hosting</b>
+    </td>
     <td align="center" width="16%">
       <img src="https://l.habyby.net/images/social/color-transparent/xcode-logo-transparent.png" width="64" height="64" alt="Xcode" />
       <br /><b>Xcode</b>
@@ -138,10 +166,7 @@ I build and improve web experiences where **engineering, performance, and visual
       <img src="https://l.habyby.net/images/social/color-transparent/testing-logo-transparent.png" width="64" height="64" alt="Testing" />
       <br /><b>Testing</b>
     </td>
-    <td align="center" width="16%">
-      <img src="https://l.habyby.net/images/social/color-transparent/cross-browser-testing-logo-transparent.png" width="64" height="64" alt="Cross-Browser Testing" />
-      <br /><b>Cross-Browser</b>
-    </td>
+    
    
    
   </tr>
@@ -191,10 +216,6 @@ I build and improve web experiences where **engineering, performance, and visual
       <br /><b>MS Office</b>
     </td>
     <td align="center" width="16%">
-      <img src="https://l.habyby.net/images/social/color-transparent/logo-design-logo-transparent.png" width="64" height="64" alt="Logo Design" />
-      <br /><b>Logo Design</b>
-    </td>
-    <td align="center" width="16%">
       <img src="https://l.habyby.net/images/social/color-transparent/frameworks-optimization-logo-transparent.png" width="64" height="64" alt="Frameworks" />
       <br /><b>Frameworks</b>
     </td>
@@ -202,26 +223,6 @@ I build and improve web experiences where **engineering, performance, and visual
    
   </tr>
   <tr>
-      <td align="center" width="16%">
-      <img src="https://l.habyby.net/images/social/color-transparent/bootstrap-logo-transparent.png" width="64" height="64" alt="Bootstrap" />
-      <br /><b>Bootstrap</b>
-    </td>
-     <td align="center" width="16%">
-      <img src="https://l.habyby.net/images/social/color-transparent/google-analytics-logo-transparent.png" width="64" height="64" alt="Google Analytics" />
-      <br /><b>Google Analytics</b>
-    </td>
-    <td align="center" width="16%">
-       <img src="https://l.habyby.net/images/social/svg/google-ads-logo-transparent.svg" alt="Google-ads" loading="lazy" width="64" height="64">
-       <br /><b>Google Ads</b>
-    </td>
-    <td align="center" width="16%">
-      <img src="https://l.habyby.net/images/social/color-transparent/social-media-seo-logo-transparent.png" width="64" height="64" alt="SEO" />
-      <br /><b>SEO</b>
-    </td>
-    <td align="center" width="16%">
-      <img src="https://l.habyby.net/images/social/color-transparent/adminltr-logo-transparent.png" width="64" height="64" alt="adminLTR" />
-      <br /><b>adminLTR</b>
-    </td>
     <td align="center" width="16%">
       <img src="https://l.habyby.net/images/social/color-transparent/sass-logo-transparent.png" width="64" height="64" alt="SASS" />
       <br /><b>SASS</b>
