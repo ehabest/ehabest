@@ -247,10 +247,16 @@ I build and improve web experiences where **engineering, performance, and visual
       <br /><b>Social Sharing</b>
     </td>
   </tr>
+  <img src="https://l.habyby.net/images/social/svg/ai-logo-transparent.svg" alt="Ai" loading="lazy" width="48" height="48">
+  
   <tr>
-   <td align="center" width="16%">
-   <img src="https://l.habyby.net/logo?name=adobe-acrobat&format=svg" width="64" height="64" alt="Social Media Sharing" />
-      <br /><b>Adobe Acrobat</b>
+    <td align="center" width="16%">
+        <img src="https://l.habyby.net/images/social/svg/ai-logo-transparent.svg" alt="Ai" loading="lazy" width="64" height="64" />
+       <br /><b>Ai</b>
+    </td>
+     <td align="center" width="16%">
+       <img src="https://l.habyby.net/logo?name=adobe-acrobat&format=svg" width="64" height="64" alt="Adobe Acrobat" />
+       <br /><b>Adobe Acrobat</b>
     </td>
   </tr>
 
