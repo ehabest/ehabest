@@ -114,13 +114,18 @@ I build and improve web experiences where **engineering, performance, and visual
        <br /><b>Frontend</b>
     </td>
      <td align="center" width="16%">
-      <img src="https://l.habyby.net/images/social/color-transparent/cms-logo-transparent.png" width="64" height="64" alt="CMS" />
-      <br /><b>CMS</b>
+      <img src="https://l.habyby.net/images/social/color-transparent/social-media-sharing-logo-transparent.png" width="64" height="64" alt="Social Media Sharing" />
+      <br /><b>Social Sharing</b>
     </td>
+    
    
     
   </tr>
   <tr>
+     <td align="center" width="16%">
+      <img src="https://l.habyby.net/images/social/color-transparent/cms-logo-transparent.png" width="64" height="64" alt="CMS" />
+      <br /><b>CMS</b>
+    </td>
       <td align="center" width="16%">
       <img src="https://l.habyby.net/images/social/color-transparent/bootstrap-logo-transparent.png" width="64" height="64" alt="Bootstrap" />
       <br /><b>Bootstrap</b>
@@ -141,10 +146,7 @@ I build and improve web experiences where **engineering, performance, and visual
       <img src="https://l.habyby.net/images/social/color-transparent/filmora-logo-transparent.png" width="64" height="64" alt="Filmora" />
       <br /><b>Filmora</b>
     </td>
-    <td align="center" width="16%">
-      <img src="https://l.habyby.net/images/social/color-transparent/cross-browser-testing-logo-transparent.png" width="64" height="64" alt="Cross-Browser Testing" />
-      <br /><b>Cross-Browser</b>
-    </td>
+    
     
  
     
@@ -154,9 +156,9 @@ I build and improve web experiences where **engineering, performance, and visual
    
   </tr>
   <tr>
-       <td align="center" width="16%">
-      <img src="https://l.habyby.net/images/social/color-transparent/google-analytics-logo-transparent.png" width="64" height="64" alt="Google Analytics" />
-      <br /><b>Google Analytics</b>
+    <td align="center" width="16%">
+      <img src="https://l.habyby.net/images/social/color-transparent/cross-browser-testing-logo-transparent.png" width="64" height="64" alt="Cross-Browser Testing" />
+      <br /><b>Cross-Browser</b>
     </td>
      <td align="center" width="16%">
       <img src="https://l.habyby.net/images/social/color-transparent/web-hosting-logo-transparent.png" width="64" height="64" alt="Web Hosting" />
@@ -174,9 +176,9 @@ I build and improve web experiences where **engineering, performance, and visual
       <img src="https://l.habyby.net/images/social/color-transparent/android-studio-logo-transparent.png" width="64" height="64" alt="Android Studio" />
       <br /><b>Android Studio</b>
     </td>
-     <td align="center" width="16%">
-      <img src="https://l.habyby.net/images/social/color-transparent/social-media-sharing-logo-transparent.png" width="64" height="64" alt="Social Media Sharing" />
-      <br /><b>Social Sharing</b>
+      <td align="center" width="16%">
+      <img src="https://l.habyby.net/images/social/color-transparent/google-analytics-logo-transparent.png" width="64" height="64" alt="Google Analytics" />
+      <br /><b>Google Analytics</b>
     </td>
    
    
