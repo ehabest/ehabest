@@ -249,7 +249,7 @@ I build and improve web experiences where **engineering, performance, and visual
   </tr>
   <tr>
     <td> 
-    https://l.habyby.net/logo?name=adobe-acrobat&format=html
+   [ https://l.habyby.net/logo?name=adobe-acrobat&format=html](https://l.habyby.net/logo?name=adobe-acrobat&format=svg)
       <br /><b>Adobe Acrobat</b>
     </td>
   </tr>
