@@ -226,10 +226,6 @@ I build and improve web experiences where **engineering, performance, and visual
       <br /><b>Design</b>
     </td>
     <td align="center" width="16%">
-      <img src="https://l.habyby.net/images/social/color-transparent/adobe-acrobat-logo-transparent.png" width="64" height="64" alt="Adobe Acrobat" />
-      <br /><b>Acrobat</b>
-    </td>
-    <td align="center" width="16%">
       <img src="https://l.habyby.net/images/social/color-transparent/frameworks-optimization-logo-transparent.png" width="64" height="64" alt="Frameworks" />
       <br /><b>Frameworks</b>
     </td>
@@ -241,21 +237,12 @@ I build and improve web experiences where **engineering, performance, and visual
       <img src="https://l.habyby.net/images/social/color-transparent/aspnet-logo-transparent.png" width="64" height="64" alt="ASP.NET" />
       <br /><b>ASP.NET</b>
     </td>
-  
-  </tr>
-  <tr>
     <td align="center" width="16%">
-       <img src="https://l.habyby.net/images/social/svg/google-ads-logo-transparent.svg" alt="Google-ads" loading="lazy" width="64" height="64">
-       <br /><b>Google Ads</b>
-    </td>
-     <td align="center" width="16%">
-      <img src="https://l.habyby.net/images/social/color-transparent/illustrator-logo-transparent.png" width="64" height="64" alt="Illustrator" />
-      <br /><b>Illustrator</b>
-    </td>
-     <td align="center" width="16%">
        <img src="https://l.habyby.net/images/social/svg/email-logo-transparent.svg" alt="Bulk email" loading="lazy" width="64" height="64" />
        <br /><b>Bulk email</b>
     </td>
+  </tr>
+  <tr>
      <td align="center" width="16%">
          <img src="https://l.habyby.net/images/social/svg/ocr-logo-transparent.svg" alt="Ocr" loading="lazy" width="64" height="64" />
        <br /><b>OCR</b>
@@ -268,18 +255,55 @@ I build and improve web experiences where **engineering, performance, and visual
         <img src="https://l.habyby.net/images/social/svg/ai-logo-transparent.svg" alt="Ai" loading="lazy" width="64" height="64" />
        <br /><b>Ai</b>
     </td>
-  </tr>
-  
-  <tr>
-    <td align="center" width="16%">
+      <td align="center" width="16%">
          <img src="https://l.habyby.net/images/social/svg/ios-logo-transparent.svg" alt="macOS" loading="lazy" width="64" height="64" />
        <br /><b>macOS</b>
     </td>
+    <td align="center" width="16%">
+      <img src="https://l.habyby.net/images/social/color-transparent/sass-logo-transparent.png" width="64" height="64" alt="SASS" />
+      <br /><b>SASS</b>
+    </td>
+ <td align="center" width="16%">
+         <img src="https://l.habyby.net/images/social/svg/scss-logo-transparent.svg" alt="Scss" loading="lazy" width="64" height="64" />
+       <br /><b>scss</b>
+    </td>
+    
+  </tr>
+  
+  <tr>
     <td align="center" width="16%">
       <img src="https://l.habyby.net/images/social/color-transparent/react-logo-transparent.png" width="64" height="64" alt="React" />
       <br /><b>React</b>
     </td>
      <td align="center" width="16%">
+       <img src="https://l.habyby.net/images/social/svg/google-ads-logo-transparent.svg" alt="Google-ads" loading="lazy" width="64" height="64">
+       <br /><b>Google Ads</b>
+    </td>
+    <td align="center" width="16%">
+      <img src="https://l.habyby.net/images/social/color-transparent/vscode-logo-transparent.png" width="64" height="64" alt="VS Code" />
+      <br /><b>VS Code</b>
+    </td>
+      <td align="center" width="16%">
+      <img src="https://l.habyby.net/images/social/color-transparent/adobe-acrobat-logo-transparent.png" width="64" height="64" alt="Adobe Acrobat" />
+      <br /><b>Acrobat</b>
+    </td>
+    <td align="center" width="16%">
+      <img src="https://l.habyby.net/images/social/color-transparent/illustrator-logo-transparent.png" width="64" height="64" alt="Illustrator" />
+      <br /><b>Illustrator</b>
+    </td>
+    <td align="center" width="16%">
+      <img src="https://l.habyby.net/images/social/color-transparent/python-logo-transparent.png" width="64" height="64" alt="Python" />
+      <br /><b>Python</b>
+    </td>
+   
+  
+  </tr>
+  <tr>
+     <td align="center" width="16%">
+         <img src="https://l.habyby.net/images/social/svg/wordpress-logo-transparent.svg" alt="WordPress" loading="lazy" width="64" height="64" />
+       <br /><b>WordPress</b>
+    </td>
+      <td align="center" width="16%">
       <img src="https://l.habyby.net/images/social/color-transparent/aws-logo-transparent.png" width="64" height="64" alt="AWS" />
       <br /><b>AWS</b>
     </td>
@@ -290,34 +314,6 @@ I build and improve web experiences where **engineering, performance, and visual
      <td align="center" width="16%">
       <img src="https://l.habyby.net/images/social/color-transparent/shopify-logo-transparent.png" width="64" height="64" alt="Shopify" />
       <br /><b>Shopify</b>
-    </td>
-    <td align="center" width="16%">
-      <img src="https://l.habyby.net/images/social/color-transparent/sass-logo-transparent.png" width="64" height="64" alt="SASS" />
-      <br /><b>SASS</b>
-    </td>
-    
-
-    
-   
-   
-  
-  </tr>
-  <tr>
-    <td align="center" width="16%">
-         <img src="https://l.habyby.net/images/social/svg/scss-logo-transparent.svg" alt="Scss" loading="lazy" width="64" height="64" />
-       <br /><b>scss</b>
-    </td>
-    <td align="center" width="16%">
-      <img src="https://l.habyby.net/images/social/color-transparent/vscode-logo-transparent.png" width="64" height="64" alt="VS Code" />
-      <br /><b>VS Code</b>
-    </td>
-    <td align="center" width="16%">
-      <img src="https://l.habyby.net/images/social/color-transparent/python-logo-transparent.png" width="64" height="64" alt="Python" />
-      <br /><b>Python</b>
-    </td>
-     <td align="center" width="16%">
-         <img src="https://l.habyby.net/images/social/svg/wordpress-logo-transparent.svg" alt="WordPress" loading="lazy" width="64" height="64" />
-       <br /><b>WordPress</b>
     </td>
     <td align="center" width="16%">
       <img src="https://l.habyby.net/images/social/color-transparent/git-logo-transparent.png" width="64" height="64" alt="Git" />
