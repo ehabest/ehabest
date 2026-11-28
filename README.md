@@ -53,7 +53,7 @@ I build and improve web experiences where **engineering, performance, and visual
       <br /><b>PHP</b>
     </td>
     <td align="center" width="16%">
-      <img src="https://l.habyby.net/images/social/svg/phpmyadmin-logo-transparent.svg" alt="Phpmyadmin" loading="lazy" width="64" height="64">
+      <img src="https://l.habyby.net/images/social/svg/phpmyadmin-logo-transparent.svg" alt="Phpmyadmin" loading="lazy" width="64" height="64" />
       <br /><b>phpMyAdmin</b>
     </td>
     <td align="center" width="16%">
@@ -266,7 +266,7 @@ I build and improve web experiences where **engineering, performance, and visual
       <br /><b>Social Sharing</b>
     </td>
      <td align="center" width="16%">
-        <img src="https://l.habyby.net/images/social/svg/frontend-logo-transparent.svg" alt="Frontend" loading="lazy" width="64" height="64">
+        <img src="https://l.habyby.net/images/social/svg/frontend-logo-transparent.svg" alt="Frontend" loading="lazy" width="64" height="64" />
        <br /><b>Frontend</b>
     </td>
      <td align="center" width="16%">
@@ -274,11 +274,11 @@ I build and improve web experiences where **engineering, performance, and visual
        <br /><b>API</b>
     </td>
      <td align="center" width="16%">
-        <img src="https://l.habyby.net/images/social/svg/cross-browser-testing-logo-transparent.svg" alt="Cross-browser-testing" loading="lazy" width="64" height="64">
+        <img src="https://l.habyby.net/images/social/svg/cross-browser-testing-logo-transparent.svg" alt="Cross-browser-testing" loading="lazy" width="64" height="64" />
        <br /><b>Cross browser testing</b>
     </td>
     <td align="center" width="16%">
-        <img src="https://l.habyby.net/images/social/svg/databases-hosting-logo-transparent.svg" alt="Databases-hosting" loading="lazy" width="64" height="64">
+        <img src="https://l.habyby.net/images/social/svg/databases-hosting-logo-transparent.svg" alt="Databases-hosting" loading="lazy" width="64" height="64" />
        <br /><b>Databases hosting</b>
     </td>
    
@@ -287,29 +287,50 @@ I build and improve web experiences where **engineering, performance, and visual
   </tr>
   <tr>
       <td align="center" width="16%">
-       <img src="https://l.habyby.net/images/social/svg/email-logo-transparent.svg" alt="Bulk email" loading="lazy" width="64" height="64">
+       <img src="https://l.habyby.net/images/social/svg/email-logo-transparent.svg" alt="Bulk email" loading="lazy" width="64" height="64" />
        <br /><b>Bulk email</b>
     </td>
      <td align="center" width="16%">
-         <img src="https://l.habyby.net/images/social/svg/ocr-logo-transparent.svg" alt="Ocr" loading="lazy" width="64" height="64">
+         <img src="https://l.habyby.net/images/social/svg/ocr-logo-transparent.svg" alt="Ocr" loading="lazy" width="64" height="64" />
        <br /><b>OCR</b>
     </td>
      <td align="center" width="16%">
-       <img src="https://l.habyby.net/images/social/svg/aws-logo-transparent.svg" alt="Aws" loading="lazy" width="64" height="64">
-       <br /><b>AWS</b>
+         <img src="https://l.habyby.net/images/social/svg/qrcode-logo-transparent.svg" alt="Qrcode" loading="lazy" width="64" height="64" />
+       <br /><b>QR Code</b>
     </td>
      <td align="center" width="16%">
         <img src="https://l.habyby.net/images/social/svg/ai-logo-transparent.svg" alt="Ai" loading="lazy" width="64" height="64" />
        <br /><b>Ai</b>
     </td>
     <td align="center" width="16%">
-         <img src="https://l.habyby.net/images/social/svg/illustrator-logo-transparent.svg" alt="Illustrator" loading="lazy" width="64" height="64">
+         <img src="https://l.habyby.net/images/social/svg/scss-logo-transparent.svg" alt="Scss" loading="lazy" width="64" height="64" />
+       <br /><b>scss</b>
+    </td>
+     <td align="center" width="16%">
+         <img src="https://l.habyby.net/images/social/svg/wordpress-logo-transparent.svg" alt="WordPress" loading="lazy" width="64" height="64" />
+       <br /><b>WordPress</b>
+    </td>
+   
+    
+   
+   
+    
+  </tr>
+  <tr>
+      <td align="center" width="16%">
+       <img src="https://l.habyby.net/images/social/svg/aws-logo-transparent.svg" alt="Aws" loading="lazy" width="64" height="64" />
+       <br /><b>AWS</b>
+    </td>
+      <td align="center" width="16%">
+         <img src="https://l.habyby.net/images/social/svg/illustrator-logo-transparent.svg" alt="Illustrator" loading="lazy" width="64" height="64" />
        <br /><b>Illustrator</b>
     </td>
-    <td align="center" width="16%">
-         <img src="https://l.habyby.net/images/social/svg/qrcode-logo-transparent.svg" alt="Qrcode" loading="lazy" width="64" height="64">
-       <br /><b>QR Code</b>
-    </td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+   
+    
     
   </tr>
 
