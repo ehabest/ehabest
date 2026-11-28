@@ -53,10 +53,24 @@ I build and improve web experiences where **engineering, performance, and visual
       <br /><b>PHP</b>
     </td>
     <td align="center" width="16%">
+      <img src="https://l.habyby.net/images/social/svg/phpmyadmin-logo-transparent.svg" alt="Phpmyadmin" loading="lazy" width="64" height="64">
+      <br /><b>phpMyAdmin</b>
+    </td>
+    <td align="center" width="16%">
+      <img src="https://l.habyby.net/images/social/color-transparent/mysql-logo-transparent.png" width="64" height="64" alt="MySQL" />
+      <br /><b>MySQL</b>
+    </td>
+    <td align="center" width="16%">
+      <img src="https://l.habyby.net/images/social/color-transparent/wamp-logo-transparent.png" width="64" height="64" alt="WAMP" />
+      <br /><b>WAMP</b>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="16%">
       <img src="https://l.habyby.net/images/social/color-transparent/javascript-logo-transparent.png" width="64" height="64" alt="JavaScript" />
       <br /><b>JavaScript</b>
     </td>
-    <td align="center" width="16%">
+     <td align="center" width="16%">
       <img src="https://l.habyby.net/images/social/color-transparent/jquery-logo-transparent.png" width="64" height="64" alt="jQuery" />
       <br /><b>jQuery</b>
     </td>
@@ -64,8 +78,6 @@ I build and improve web experiences where **engineering, performance, and visual
       <img src="https://l.habyby.net/images/social/color-transparent/ajax-logo-transparent.png" width="64" height="64" alt="AJAX" />
       <br /><b>AJAX</b>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="16%">
       <img src="https://l.habyby.net/images/social/color-transparent/json-logo-transparent.png" width="64" height="64" alt="JSON" />
       <br /><b>JSON</b>
@@ -74,10 +86,14 @@ I build and improve web experiences where **engineering, performance, and visual
       <img src="https://l.habyby.net/images/social/color-transparent/xml-logo-transparent.png" width="64" height="64" alt="XML" />
       <br /><b>XML</b>
     </td>
-    <td align="center" width="16%">
+     <td align="center" width="16%">
       <img src="https://l.habyby.net/images/social/color-transparent/aspnet-logo-transparent.png" width="64" height="64" alt="ASP.NET" />
       <br /><b>ASP.NET</b>
     </td>
+    
+   
+  </tr>
+  <tr>
     <td align="center" width="16%">
       <img src="https://l.habyby.net/images/social/color-transparent/xcode-logo-transparent.png" width="64" height="64" alt="Xcode" />
       <br /><b>Xcode</b>
@@ -86,12 +102,10 @@ I build and improve web experiences where **engineering, performance, and visual
       <img src="https://l.habyby.net/images/social/color-transparent/android-studio-logo-transparent.png" width="64" height="64" alt="Android Studio" />
       <br /><b>Android Studio</b>
     </td>
-    <td align="center" width="16%">
+     <td align="center" width="16%">
       <img src="https://l.habyby.net/images/social/color-transparent/testing-logo-transparent.png" width="64" height="64" alt="Testing" />
       <br /><b>Testing</b>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="16%">
       <img src="https://l.habyby.net/images/social/color-transparent/cross-browser-testing-logo-transparent.png" width="64" height="64" alt="Cross-Browser Testing" />
       <br /><b>Cross-Browser</b>
@@ -104,23 +118,16 @@ I build and improve web experiences where **engineering, performance, and visual
       <img src="https://l.habyby.net/images/social/color-transparent/functional-testing-logo-transparent.png" width="64" height="64" alt="Functional Testing" />
       <br /><b>Functional</b>
     </td>
-    <td align="center" width="16%">
+   
+  </tr>
+  <tr>
+     <td align="center" width="16%">
       <img src="https://l.habyby.net/images/social/color-transparent/performance-testing-logo-transparent.png" width="64" height="64" alt="Performance Testing" />
       <br /><b>Performance</b>
     </td>
     <td align="center" width="16%">
       <img src="https://l.habyby.net/images/social/color-transparent/databases-hosting-logo-transparent.png" width="64" height="64" alt="Databases" />
       <br /><b>Databases</b>
-    </td>
-    <td align="center" width="16%">
-      <img src="https://l.habyby.net/images/social/color-transparent/mysql-logo-transparent.png" width="64" height="64" alt="MySQL" />
-      <br /><b>MySQL</b>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="16%">
-      <img src="https://l.habyby.net/images/social/color-transparent/wamp-logo-transparent.png" width="64" height="64" alt="WAMP" />
-      <br /><b>WAMP</b>
     </td>
     <td align="center" width="16%">
       <img src="https://l.habyby.net/images/social/color-transparent/web-hosting-logo-transparent.png" width="64" height="64" alt="Web Hosting" />
@@ -138,12 +145,13 @@ I build and improve web experiences where **engineering, performance, and visual
       <img src="https://l.habyby.net/images/social/color-transparent/wix-logo-transparent.png" width="64" height="64" alt="Wix" />
       <br /><b>Wix</b>
     </td>
-    <td align="center" width="16%">
+   
+  </tr>
+  <tr>
+     <td align="center" width="16%">
       <img src="https://l.habyby.net/images/social/color-transparent/shopify-logo-transparent.png" width="64" height="64" alt="Shopify" />
       <br /><b>Shopify</b>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="16%">
       <img src="https://l.habyby.net/images/social/color-transparent/design-multimedia-logo-transparent.png" width="64" height="64" alt="Design" />
       <br /><b>Design</b>
@@ -164,12 +172,13 @@ I build and improve web experiences where **engineering, performance, and visual
       <img src="https://l.habyby.net/images/social/color-transparent/adobe-acrobat-logo-transparent.png" width="64" height="64" alt="Adobe Acrobat" />
       <br /><b>Acrobat</b>
     </td>
-    <td align="center" width="16%">
+  
+  </tr>
+  <tr>
+      <td align="center" width="16%">
       <img src="https://l.habyby.net/images/social/color-transparent/microsoft-office-logo-transparent.png" width="64" height="64" alt="Microsoft Office" />
       <br /><b>MS Office</b>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="16%">
       <img src="https://l.habyby.net/images/social/color-transparent/ui-ux-design-logo-transparent.png" width="64" height="64" alt="UI/UX" />
       <br /><b>UI/UX</b>
@@ -190,12 +199,17 @@ I build and improve web experiences where **engineering, performance, and visual
       <img src="https://l.habyby.net/images/social/color-transparent/bootstrap-logo-transparent.png" width="64" height="64" alt="Bootstrap" />
       <br /><b>Bootstrap</b>
     </td>
-    <td align="center" width="16%">
-      <img src="https://l.habyby.net/images/social/color-transparent/google-analytics-logo-transparent.png" width="64" height="64" alt="Google Analytics" />
-      <br /><b>Google Analytics & Ads</b>
-    </td>
+   
   </tr>
   <tr>
+     <td align="center" width="16%">
+      <img src="https://l.habyby.net/images/social/color-transparent/google-analytics-logo-transparent.png" width="64" height="64" alt="Google Analytics" />
+      <br /><b>Google Analytics</b>
+    </td>
+    <td align="center" width="16%">
+       <img src="https://l.habyby.net/images/social/svg/google-ads-logo-transparent.svg" alt="Google-ads" loading="lazy" width="64" height="64">
+       <br /><b>Google Ads</b>
+    </td>
     <td align="center" width="16%">
       <img src="https://l.habyby.net/images/social/color-transparent/social-media-seo-logo-transparent.png" width="64" height="64" alt="SEO" />
       <br /><b>SEO</b>
@@ -212,7 +226,10 @@ I build and improve web experiences where **engineering, performance, and visual
       <img src="https://l.habyby.net/images/social/color-transparent/sass-logo-transparent.png" width="64" height="64" alt="SASS" />
       <br /><b>SASS</b>
     </td>
-    <td align="center" width="16%">
+  
+  </tr>
+  <tr>
+      <td align="center" width="16%">
       <img src="https://l.habyby.net/images/social/color-transparent/python-logo-transparent.png" width="64" height="64" alt="Python" />
       <br /><b>Python</b>
     </td>
@@ -220,8 +237,6 @@ I build and improve web experiences where **engineering, performance, and visual
       <img src="https://l.habyby.net/images/social/color-transparent/react-logo-transparent.png" width="64" height="64" alt="React" />
       <br /><b>React</b>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="16%">
       <img src="https://l.habyby.net/images/social/color-transparent/git-logo-transparent.png" width="64" height="64" alt="Git" />
       <br /><b>Git</b>
@@ -238,7 +253,9 @@ I build and improve web experiences where **engineering, performance, and visual
       <img src="https://l.habyby.net/images/social/color-transparent/azure-logo-transparent.png" width="64" height="64" alt="Azure" />
       <br /><b>Azure</b>
     </td>
-    <td align="center" width="16%">
+   
+  </tr>
+   <td align="center" width="16%">
       <img src="https://l.habyby.net/images/social/color-transparent/cloudflare-logo-transparent.png" width="64" height="64" alt="Cloudflare" />
       <br /><b>Cloudflare</b>
     </td>
@@ -246,10 +263,11 @@ I build and improve web experiences where **engineering, performance, and visual
       <img src="https://l.habyby.net/images/social/color-transparent/social-media-sharing-logo-transparent.png" width="64" height="64" alt="Social Media Sharing" />
       <br /><b>Social Sharing</b>
     </td>
-  </tr>
-  <img src="https://l.habyby.net/images/social/svg/ai-logo-transparent.svg" alt="Ai" loading="lazy" width="48" height="48">
-  
   <tr>
+     <td align="center" width="16%">
+        <img src="https://l.habyby.net/images/social/svg/frontend-logo-transparent.svg" alt="Frontend" loading="lazy" width="64" height="64">
+       <br /><b>Frontend</b>
+    </td>
      <td align="center" width="16%">
         <img src="https://l.habyby.net/images/social/svg/api-logo-transparent.svg" alt="API" loading="lazy" width="64" height="64"/>
        <br /><b>API</b>
@@ -259,21 +277,39 @@ I build and improve web experiences where **engineering, performance, and visual
        <br /><b>Cross browser testing</b>
     </td>
     <td align="center" width="16%">
+        <img src="https://l.habyby.net/images/social/svg/databases-hosting-logo-transparent.svg" alt="Databases-hosting" loading="lazy" width="64" height="64">
+       <br /><b>Databases hosting</b>
+    </td>
+   
+   
+  
+  </tr>
+  <tr>
+      <td align="center" width="16%">
+       <img src="https://l.habyby.net/images/social/svg/email-logo-transparent.svg" alt="Bulk email" loading="lazy" width="64" height="64">
+       <br /><b>Bulk email</b>
+    </td>
+     <td align="center" width="16%">
+         <img src="https://l.habyby.net/images/social/svg/ocr-logo-transparent.svg" alt="Ocr" loading="lazy" width="64" height="64">
+       <br /><b>OCR</b>
+    </td>
+     <td align="center" width="16%">
        <img src="https://l.habyby.net/images/social/svg/aws-logo-transparent.svg" alt="Aws" loading="lazy" width="64" height="64">
        <br /><b>AWS</b>
     </td>
-    <td align="center" width="16%">
+     <td align="center" width="16%">
         <img src="https://l.habyby.net/images/social/svg/ai-logo-transparent.svg" alt="Ai" loading="lazy" width="64" height="64" />
        <br /><b>Ai</b>
     </td>
-     <td align="center" width="16%">
-        <img src="https://l.habyby.net/images/social/svg/azure-logo-transparent.svg" alt="Azure" loading="lazy" width="64" height="64">
-       <br /><b>Azure</b>
+    <td align="center" width="16%">
+         <img src="https://l.habyby.net/images/social/svg/illustrator-logo-transparent.svg" alt="Illustrator" loading="lazy" width="64" height="64">
+       <br /><b>Illustrator</b>
     </td>
-     <td align="center" width="16%">
-       <img src="https://l.habyby.net/logo?name=adobe-acrobat&format=svg" width="64" height="64" alt="Adobe Acrobat" />
-       <br /><b>Adobe Acrobat</b>
+    <td align="center" width="16%">
+         <img src="https://l.habyby.net/images/social/svg/qrcode-logo-transparent.svg" alt="Qrcode" loading="lazy" width="64" height="64">
+       <br /><b>QR Code</b>
     </td>
+    
   </tr>
 
   
