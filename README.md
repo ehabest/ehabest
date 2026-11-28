@@ -246,7 +246,12 @@ I build and improve web experiences where **engineering, performance, and visual
       <img src="https://l.habyby.net/images/social/color-transparent/social-media-sharing-logo-transparent.png" width="64" height="64" alt="Social Media Sharing" />
       <br /><b>Social Sharing</b>
     </td>
-   
+  </tr>
+  <tr>
+    <td> 
+    https://l.habyby.net/logo?name=adobe-acrobat&format=html
+      <br /><b>Adobe Acrobat</b>
+    </td>
   </tr>
 
   
