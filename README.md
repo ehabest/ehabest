@@ -1,9 +1,7 @@
 <div align="center">
    <img src="images/banner3.svg?v=1" alt="Eng. Ihab Elkady — Senior Web Designer and Core PHP Developer" width="100%" />
 </div>
-<div align="center">
-   <img src="images/banner2.svg?v=5" alt="Eng. Ihab Elkady — Senior Web Designer and Core PHP Developer" width="100%" />
-</div>
+
 <div align="center">
   <img src="images/header2.svg" alt="Eng. Ihab Elkady — Senior Web Designer and Core PHP Developer" width="100%" />
   <br />
