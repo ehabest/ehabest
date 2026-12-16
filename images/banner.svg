@@ -198,7 +198,7 @@
     <circle cx="195" cy="198" r="110" fill="#0B132B" />
 	<g clip-path="url(#avatarClip)">
 	  <image
-		href="./ehab_elkady.png"
+		href="images/ehab_elkady.png"
 		x="85"
 		y="83.325"
 		width="220"
