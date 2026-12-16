@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <img src="images/header2.svg" alt="Eng. Ihab Elkady — Senior Web Designer and Core PHP Developer" width="100%" />
+ 
   <br />
   <a href="https://ihab.habyby.net/">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1200&color=38BDF8&center=true&vCenter=true&width=760&lines=Computer+%26+Software+Engineer;14%2B+Years+in+Web+Design+%26+Development;Core+PHP+%7C+MySQL+%7C+JavaScript;UI%2FUX+%7C+Performance+%7C+SEO" alt="Animated professional headline" />
