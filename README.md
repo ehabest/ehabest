@@ -2,20 +2,18 @@
    <img src="images/banner3.svg?v=1" alt="Eng. Ihab Elkady — Senior Web Designer and Core PHP Developer" width="100%" />
 </div>
 
-<div align="center">
- 
-  <br />
-  <a href="https://ihab.habyby.net/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1200&color=38BDF8&center=true&vCenter=true&width=760&lines=Computer+%26+Software+Engineer;14%2B+Years+in+Web+Design+%26+Development;Core+PHP+%7C+MySQL+%7C+JavaScript;UI%2FUX+%7C+Performance+%7C+SEO" alt="Animated professional headline" />
-  </a>
-</div>
+
 
 <p align="center">
   <a href="https://ihab.habyby.net/"><img src="https://img.shields.io/badge/PORTFOLIO-Visit-0B84F3?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://github.com/ehabest"><img src="https://img.shields.io/badge/GITHUB-ehabest-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/ehabest"><img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
-
+<div align="center">
+  <a href="https://ihab.habyby.net/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1200&color=38BDF8&center=true&vCenter=true&width=760&lines=Computer+%26+Software+Engineer;14%2B+Years+in+Web+Design+%26+Development;Core+PHP+%7C+MySQL+%7C+JavaScript;UI%2FUX+%7C+Performance+%7C+SEO" alt="Animated professional headline" />
+  </a>
+</div>
 
 **Senior Web Designer · Core PHP Developer · Computer & Software Engineer**
 
